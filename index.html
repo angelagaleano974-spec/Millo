@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Academia Futuro Millonario</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)),
+      url("https://images.unsplash.com/photo-1526304640581-d334cdbbf45e");
+      background-size: cover;
+      background-attachment: fixed;
+      color: white;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      color: gold;
+    }
+
+    header p {
+      font-size: 1.2rem;
+    }
+
+    .search {
+      max-width: 500px;
+      margin: 20px auto;
+      display: flex;
+      background: #111;
+      border-radius: 40px;
+      padding: 10px 20px;
+    }
+
+    .search input {
+      flex: 1;
+      background: transparent;
+      border: none;
+      color: white;
+      font-size: 1rem;
+      outline: none;
+    }
+
+    .videos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 25px;
+      padding: 40px;
+    }
+
+    .video {
+      background: rgba(0,0,0,0.85);
+      border-radius: 15px;
+      padding: 15px;
+    }
+
+    .video h3 {
+      color: gold;
+      font-size: 1rem;
+      margin-bottom: 10px;
+    }
+
+    iframe {
+      width: 100%;
+      height: 200px;
+      border-radius: 10px;
+      border: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #aaa;
+    }
+  </style>
+</head>
+
+<body>
+
+<script>
+  window.onload = function () {
+    alert("💰 Bienvenido futuro millonario 💰");
+  };
+
+  function buscar() {
+    let input = document.getElementById("buscador").value.toLowerCase();
+    let videos = document.getElementsByClassName("video");
+
+    for (let i = 0; i < videos.length; i++) {
+      let title = videos[i].getAttribute("data-title");
+      videos[i].style.display = title.includes(input) ? "block" : "none";
+    }
+  }
+</script>
+
+<header>
+  <h1>Academia Futuro Millonario</h1>
+  <p>Desarrollo personal · Mentalidad · Finanzas · Negocios</p>
+</header>
+
+<div class="search">
+  🔍
+  <input type="text" id="buscador" placeholder="Buscar curso..." onkeyup="buscar()">
+</div>
+
+<section class="videos">
+
+  <div class="video" data-title="mentalidad">
+    <h3>Mentalidad Millonaria</h3>
+    <iframe src="https://www.youtube.com/embed/ZXsQAXx_ao0" allowfullscreen></iframe>
+  </div>
+
+  <div class="video" data-title="disciplina">
+    <h3>Disciplina y Éxito</h3>
+    <iframe src="https://www.youtube.com/embed/wnHW6o8WMas" allowfullscreen></iframe>
+  </div>
+
+  <div class="video" data-title="habitos ricos">
+    <h3>Hábitos de los Ricos</h3>
+    <iframe src="https://www.youtube.com/embed/4Z7H5R5k1S8" allowfullscreen></iframe>
+  </div>
+
+  <div class="video" data-title="finanzas">
+    <h3>Educación Financiera</h3>
+    <iframe src="https://www.youtube.com/embed/QrM1zH5y4zM" allowfullscreen></iframe>
+  </div>
+
+  <div class="video" data-title="libertad financiera">
+    <h3>Libertad Financiera</h3>
+    <iframe src="https://www.youtube.com/embed/5jz2Zb6Lz_s" allowfullscreen></iframe>
+  </div>
+
+  <div class="video" data-title="negocios">
+    <h3>Negocios Online</h3>
+    <iframe src="https://www.youtube.com/embed/r0x2wYx0E0k" allowfullscreen></iframe>
+  </div>
+
+  <div class="video" data-title="productividad">
+    <h3>Productividad</h3>
+    <iframe src="https://www.youtube.com/embed/Yk6X0xk0h2Y" allowfullscreen></iframe>
+  </div>
+
+  <div class="video" data-title="motivacion">
+    <h3>Motivación Diaria</h3>
+    <iframe src="https://www.youtube.com/embed/1Z9E3pJw3aQ" allowfullscreen></iframe>
+  </div>
+
+  <div class="video" data-title="liderazgo">
+    <h3>Liderazgo</h3>
+    <iframe src="https://www.youtube.com/embed/5Z6X2k9zK2Q" allowfullscreen></iframe>
+  </div>
+
+  <div class="video" data-title="emprendimiento">
+    <h3>Emprendimiento</h3>
+    <iframe src="https://www.youtube.com/embed/y1j7u2XqG1I" allowfullscreen></iframe>
+  </div>
+
+  <div class="video" data-title="ingresos">
+    <h3>Ingresos Pasivos</h3>
+    <iframe src="https://www.youtube.com/embed/Hg3pZ9v1QkM" allowfullscreen></iframe>
+  </div>
+
+  <div class="video" data-title="abundancia">
+    <h3>Mentalidad de Abundancia</h3>
+    <iframe src="https://www.youtube.com/embed/Lk9nYQFf5yE" allowfullscreen></iframe>
+  </div>
+
+  <div class="video" data-title="crecimiento">
+    <h3>Crecimiento Personal</h3>
+    <iframe src="https://www.youtube.com/embed/4Y0n9v5YB5U" allowfullscreen></iframe>
+  </div>
+
+  <div class="video" data-title="enfoque">
+    <h3>Enfoque Mental</h3>
+    <iframe src="https://www.youtube.com/embed/f9z3n4GxY5w" allowfullscreen></iframe>
+  </div>
+
+  <div class="video" data-title="vida exitosa">
+    <h3>Vida Exitosa</h3>
+    <iframe src="https://www.youtube.com/embed/9X5J2pL3Z0E" allowfullscreen></iframe>
+  </div>
+
+  <div class="video" data-title="exito">
+    <h3>Cómo Tener Éxito</h3>
+    <iframe src="https://www.youtube.com/embed/8ZhoeSaPF-k" allowfullscreen></iframe>
+  </div>
+
+  <div class="video" data-title="rutina">
+    <h3>Rutina de Millonarios</h3>
+    <iframe src="https://www.youtube.com/embed/YZ3w4g4ZpLQ" allowfullscreen></iframe>
+  </div>
+
+  <div class="video" data-title="control emocional">
+    <h3>Control Emocional</h3>
+    <iframe src="https://www.youtube.com/embed/fG9X1XKqZcI" allowfullscreen></iframe>
+  </div>
+
+  <div class="video" data-title="marca personal">
+    <h3>Marca Personal</h3>
+    <iframe src="https://www.youtube.com/embed/3n4MP7U8J2E" allowfullscreen></iframe>
+  </div>
+
+  <div class="video" data-title="ventas">
+    <h3>Ventas</h3>
+    <iframe src="https://www.youtube.com/embed/9QpPp9z6KqQ" allowfullscreen></iframe>
+  </div>
+
+  <div class="video" data-title="mentalidad rica">
+    <h3>Mentalidad Rica</h3>
+    <iframe src="https://www.youtube.com/embed/WcH5xZJ8K3k" allowfullscreen></iframe>
+  </div>
+
+  <div class="video" data-title="negocios digitales">
+    <h3>Negocios Digitales</h3>
+    <iframe src="https://www.youtube.com/embed/x3y4Z8k9Q0M" allowfullscreen></iframe>
+  </div>
+
+  <div class="video" data-title="inversiones">
+    <h3>Inversiones</h3>
+    <iframe src="https://www.youtube.com/embed/0Zp0W2p8Q9Q" allowfullscreen></iframe>
+  </div>
+
+  <div class="video" data-title="criptomonedas">
+    <h3>Criptomonedas</h3>
+    <iframe src="https://www.youtube.com/embed/SSo_EIwHSd4" allowfullscreen></iframe>
+  </div>
+
+  <div class="video" data-title="mindset">
+    <h3>Mindset Ganador</h3>
+    <iframe src="https://www.youtube.com/embed/8U5s4Tz1L6k" allowfullscreen></iframe>
+  </div>
+
+  <div class="video" data-title="superacion">
+    <h3>Superación Personal</h3>
+    <iframe src="https://www.youtube.com/embed/8ZhoeSaPF-k" allowfullscreen></iframe>
+  </div>
+
+  <div class="video" data-title="finanzas personales">
+    <h3>Finanzas Personales</h3>
+    <iframe src="https://www.youtube.com/embed/QrM1zH5y4zM" allowfullscreen></iframe>
+  </div>
+
+  <div class="video" data-title="motivacion extrema">
+    <h3>Motivación Extrema</h3>
+    <iframe src="https://www.youtube.com/embed/wnHW6o8WMas" allowfullscreen></iframe>
+  </div>
+
+  <div class="video" data-title="exito financiero">
+    <h3>Éxito Financiero</h3>
+    <iframe src="https://www.youtube.com/embed/5jz2Zb6Lz_s" allowfullscreen></iframe>
+  </div>
+
+  <div class="video" data-title="mentalidad ganadora">
+    <h3>Mentalidad Ganadora</h3>
+    <iframe src="https://www.youtube.com/embed/QZ9kX3F2Z5U" allowfullscreen></iframe>
+  </div>
+
+</section>
+
+<footer>
+  © 2026 Academia Futuro Millonario
+</footer>
+
+</body>
+  </html>
